@@ -33,7 +33,7 @@ const routes = [
     '/about/memberships', '/about/licenses', '/about/news', '/reviews', '/contact', '/access', '/access/homeowners', '/access/staff', '/this-page-does-not-exist',
   ].map((path) => ({ path, as: null })),
   ...['/owner', '/owner/agreements', '/owner/agreements/agr_ellis_co3', '/owner/homes', '/owner/homes/hm_ellis_stockton', '/owner/homes/hm_ellis_hamilton', '/owner/appointments', '/owner/maintenance', '/owner/maintenance/req_1041', '/owner/profile'].map((path) => ({ path, as: 'owner' })),
-  ...['/staff', '/staff/appointments', '/staff/requests', '/staff/requests/req_1042', '/staff/homes', '/staff/homes/hm_hybla36', '/staff/homes/new', '/staff/agreements', '/staff/agreements/agr_ellis_co3', '/staff/agreements/new', '/staff/homeowners', '/staff/leads', '/staff/market', '/staff/homes/hm_oronoco_1007'].map((path) => ({ path, as: 'staff' })),
+  ...['/staff', '/staff/appointments', '/staff/requests', '/staff/requests/req_1042', '/staff/homes', '/staff/homes/hm_hybla36', '/staff/homes/new', '/staff/agreements', '/staff/agreements/agr_ellis_co3', '/staff/agreements/new', '/staff/homeowners', '/staff/leads', '/staff/market', '/staff/market/sales', '/staff/homes/hm_oronoco_1007'].map((path) => ({ path, as: 'staff' })),
   ...['/admin', '/admin/users', '/admin/roles', '/admin/settings', '/admin/activity'].map((path) => ({ path, as: 'admin' })),
 ].filter((r) => !only || r.path.startsWith(only))
 

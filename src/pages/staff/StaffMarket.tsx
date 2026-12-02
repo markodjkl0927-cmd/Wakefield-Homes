@@ -22,6 +22,7 @@ import { useAppStore } from '@/store'
 import { Badge, BarChart, Button, Card, CardBody, CardHeader, Checkbox, Field, Input, Segmented, StatCard, Table, TBody, TD, TH, THead } from '@/components/ui'
 import { PageHeader } from '@/components/portal/PageHeader'
 import { StaffGuard } from './components/common'
+import { MarketNav } from './components/MarketNav'
 
 /**
  * Market analysis (Staff): the company's comparative market analysis (CMA) for the Oronoco Street
@@ -140,6 +141,7 @@ function MarketAnalysisWorkspace() {
           ) : undefined
         }
       />
+      <MarketNav />
 
       <div className="space-y-6">
         <MarketSnapshot />

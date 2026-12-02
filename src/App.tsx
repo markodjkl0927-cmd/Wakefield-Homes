@@ -60,6 +60,7 @@ const StaffAgreementEditor = lazy(() => import('@/pages/staff/StaffAgreementEdit
 const StaffHomeowners = lazy(() => import('@/pages/staff/StaffHomeowners'))
 const StaffLeads = lazy(() => import('@/pages/staff/StaffLeads'))
 const StaffMarket = lazy(() => import('@/pages/staff/StaffMarket'))
+const StaffMarketSales = lazy(() => import('@/pages/staff/StaffMarketSales'))
 
 /* Super Admin */
 const AdminOverview = lazy(() => import('@/pages/admin/AdminOverview'))
@@ -146,6 +147,7 @@ export default function App() {
           <Route path="homes/new" element={<StaffHomeEditor />} />
           <Route path="homes/:id" element={<StaffHomeEditor />} />
           <Route path="market" element={<StaffMarket />} />
+          <Route path="market/sales" element={<StaffMarketSales />} />
           <Route path="agreements" element={<StaffAgreements />} />
           <Route path="agreements/new" element={<StaffAgreementEditor />} />
           <Route path="agreements/:id" element={<StaffAgreementEditor />} />

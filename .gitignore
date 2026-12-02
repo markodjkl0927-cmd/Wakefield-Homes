@@ -5,3 +5,8 @@ dist
 .DS_Store
 .screenshots
 test-results
+
+# Local secrets (the CMA agent key). .env.example is the template.
+.env
+.env.*
+!.env.example
